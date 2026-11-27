@@ -38,10 +38,12 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
 
 ## Phase 1 — Shared types
 
-- [ ] **1.1 Schemas and types**
+- [x] **1.1 Schemas and types**
   - Files: `packages/shared/src/schemas.ts`, `types.ts`, `index.ts`.
   - zod schemas: `TrackSchema`, `RecordSchema`, `PhotoMetaSchema`, plus `SyncPushSchema` and `SyncPullResponseSchema` (see Phase 7 for shape). Infer TS types from zod.
   - Done when: tests validate a good record, reject missing artist/title, reject bad dates.
+  > Added zod 3 schemas (Track/Record/PhotoMeta/SyncPush/SyncPullResponse) matching the AGENTS.md data model; `index.ts` now re-exports schemas + inferred types (dropped the 0.1 APP_NAME placeholder).
+  > Verified: `pnpm check` green — 5 shared tests cover good record, missing artist/title, bad dates, and sync shapes.
 
 - [ ] **1.2 Normalization helper**
   - File: `packages/shared/src/normalize.ts` with `normalize(s)`, `matchesQuery(record, query)`.

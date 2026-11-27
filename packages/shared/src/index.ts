@@ -1,1 +1,2 @@
-export const APP_NAME = 'Platenbak'
+export * from './schemas'
+export * from './types'
