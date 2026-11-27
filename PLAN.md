@@ -29,10 +29,12 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
   > Scaffolded pnpm workspace (shared/web/server) with root scripts, ESLint flat config + Prettier, tsconfig.base.json; `shared` is consumed as TS source via workspace link.
   > Verified: `pnpm check` green (1 test per package); `pnpm dev` serves web on :5173 and `GET /api/health` returns `{"ok":true}` on :8787.
 
-- [ ] **0.2 Global styles and app shell**
+- [x] **0.2 Global styles and app shell**
   - Files: `apps/web/src/styles/tokens.css`, `global.css`, `App.tsx`, router with routes `/`, `/record/:id`, `/new`, `/edit/:id`, `/settings`.
   - Bottom tab bar (Collection, Add, Settings). Dark, warm "record shop" look (wood/cream/black palette via CSS variables).
   - Done when: navigating between 3 placeholder pages works at 375px and 1280px width; one component test renders the shell.
+  > Added react-router-dom v6 with all five routes, bottom tab bar (Collection/Add/Settings), and wood/cream/black tokens in global.css; mobile-first with 56px tab targets, content max-width centered at all widths.
+  > Verified: shell component test passes (tab bar + active state); dev server serves all modules on :5173.
 
 ## Phase 1 — Shared types
 

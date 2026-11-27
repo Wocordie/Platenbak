@@ -1,0 +1,88 @@
+/* Global styles — reset, app shell layout, bottom tab bar. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+.app-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-4);
+}
+
+.page {
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+}
+
+.page h1 {
+  font-size: var(--text-xl);
+  line-height: 1.2;
+}
+
+.page p {
+  margin-top: var(--space-2);
+  color: var(--color-cream-dim);
+}
+
+.tab-bar {
+  display: flex;
+  background-color: var(--color-surface);
+  border-top: 1px solid var(--color-wood-dark);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.tab-bar a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--tabbar-height);
+  color: var(--color-cream-dim);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tab-bar a[aria-current='page'] {
+  color: var(--color-accent);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+
+@media (min-width: 768px) {
+  .app-content {
+    padding: var(--space-6);
+  }
+}
