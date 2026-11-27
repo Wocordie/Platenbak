@@ -1,0 +1,31 @@
+Read AGENTS.md and PLAN.md. Do task 2.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 2.3 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+
+Read AGENTS.md and PLAN.md. Do task 3.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 3.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 3.3 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 3.4 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 3.5 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+
+Read AGENTS.md and PLAN.md. Do task 4.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 4.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 4.3 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+
+Read AGENTS.md and PLAN.md. Do task 5.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 5.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+
+Read AGENTS.md and PLAN.md. Do task 6.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 6.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 6.3 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+
+Read AGENTS.md and PLAN.md. Do task 7.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 7.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 7.3 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop.
+
+Read AGENTS.md and PLAN.md. Do task 8.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 8.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 8.3 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 8.4 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop.
+
+Read AGENTS.md and PLAN.md. Do task 9.1 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop. 
+Read AGENTS.md and PLAN.md. Do task 9.2 only. Read only the files the task lists. When finished, run `pnpm check`, tick the box in PLAN.md, commit, and stop.
