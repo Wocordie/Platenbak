@@ -45,10 +45,12 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
   > Added zod 3 schemas (Track/Record/PhotoMeta/SyncPush/SyncPullResponse) matching the AGENTS.md data model; `index.ts` now re-exports schemas + inferred types (dropped the 0.1 APP_NAME placeholder).
   > Verified: `pnpm check` green — 5 shared tests cover good record, missing artist/title, bad dates, and sync shapes.
 
-- [ ] **1.2 Normalization helper**
+- [x] **1.2 Normalization helper**
   - File: `packages/shared/src/normalize.ts` with `normalize(s)`, `matchesQuery(record, query)`.
   - `normalize("Björk ")` → `"bjork"`. `matchesQuery` requires every whitespace-separated query token to be a substring of artist, title, or any genre.
   - Done when: tests cover diacritics, case, multiple tokens, empty query (matches all), genre match.
+  > `normalize` = lowercase + NFD diacritic strip + trim + space collapse; `matchesQuery` requires every token to hit artist, title or a genre (empty query matches all). Re-exported from `index.ts`.
+  > Verified: `pnpm check` green — 5 new tests cover diacritics, case, multi-token, empty query and genre match.
 
 ## Phase 2 — Local data layer (web)
 
