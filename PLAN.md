@@ -22,10 +22,12 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
 
 ## Phase 0 — Project setup
 
-- [ ] **0.1 Monorepo scaffold**
+- [x] **0.1 Monorepo scaffold**
   - Create pnpm workspace with `packages/shared`, `apps/web` (Vite React TS), `apps/server` (Hono, TS, tsx for dev).
   - Root scripts: `dev`, `check`, `lint`, `typecheck`, `test`. Add ESLint, Prettier, Vitest, `.gitignore`, `tsconfig.base.json`.
   - Done when: `pnpm install` works; `pnpm check` passes with one trivial test per package; `pnpm dev` starts web on :5173 and server on :8787 returning `{ok:true}` at `GET /api/health`.
+  > Scaffolded pnpm workspace (shared/web/server) with root scripts, ESLint flat config + Prettier, tsconfig.base.json; `shared` is consumed as TS source via workspace link.
+  > Verified: `pnpm check` green (1 test per package); `pnpm dev` serves web on :5173 and `GET /api/health` returns `{"ok":true}` on :8787.
 
 - [ ] **0.2 Global styles and app shell**
   - Files: `apps/web/src/styles/tokens.css`, `global.css`, `App.tsx`, router with routes `/`, `/record/:id`, `/new`, `/edit/:id`, `/settings`.
