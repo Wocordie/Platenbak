@@ -54,9 +54,11 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
 
 ## Phase 2 — Local data layer (web)
 
-- [ ] **2.1 Dexie schema**
+- [x] **2.1 Dexie schema**
   - File: `apps/web/src/db/dexie.ts`. Tables: `records` (id, artistNorm, titleNorm, updatedAt, dirty), `photos` (id, recordId, updatedAt, uploaded), `meta` (key). Store normalized fields on the record for fast search. Version 1.
   - Done when: test using `fake-indexeddb` can open DB and insert a record and a photo with a Blob.
+  > Dexie `platenbak` v1 with typed tables (records/photos/meta); row types add web-only extras (`artistNorm`/`titleNorm`/`dirty`, `blob`/`uploaded`) on top of the shared types.
+  > Verified: fake-indexeddb test (node env) opens the DB and round-trips a record plus a photo with a Blob; `pnpm check` green.
 
 - [ ] **2.2 Records repository**
   - File: `apps/web/src/db/records.ts`: `createRecord`, `updateRecord`, `softDeleteRecord`, `getRecord`, `listRecords` (excludes deleted, sorted by artistNorm then year then titleNorm). Every write sets `updatedAt = now` and `dirty = true`.
