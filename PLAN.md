@@ -60,9 +60,11 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
   > Dexie `platenbak` v1 with typed tables (records/photos/meta); row types add web-only extras (`artistNorm`/`titleNorm`/`dirty`, `blob`/`uploaded`) on top of the shared types.
   > Verified: fake-indexeddb test (node env) opens the DB and round-trips a record plus a photo with a Blob; `pnpm check` green.
 
-- [ ] **2.2 Records repository**
+- [x] **2.2 Records repository**
   - File: `apps/web/src/db/records.ts`: `createRecord`, `updateRecord`, `softDeleteRecord`, `getRecord`, `listRecords` (excludes deleted, sorted by artistNorm then year then titleNorm). Every write sets `updatedAt = now` and `dirty = true`.
   - Done when: tests cover create/update/delete/list ordering and dirty flag.
+  > `records.ts` repository over the Dexie table: create (uuid + timestamps + normalized fields), partial update, soft delete, get, and list sorted by artistNorm → year (missing last) → titleNorm; every write stamps `updatedAt` and `dirty`.
+  > Verified: 9 fake-indexeddb tests cover create/update/delete/get/list ordering, exclusion of deleted rows and the dirty flag; `pnpm check` green.
 
 - [ ] **2.3 Photos repository + image processing**
   - Files: `apps/web/src/db/photos.ts`, `apps/web/src/lib/image.ts`.
