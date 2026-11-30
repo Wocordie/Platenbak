@@ -34,6 +34,7 @@ it('opens the database and stores a record with a photo blob', async () => {
     updatedAt: now,
     deletedAt: null,
     blob: new Blob(['fake-jpeg-bytes'], { type: 'image/jpeg' }),
+    thumbBlob: new Blob(['fake-thumb-bytes'], { type: 'image/jpeg' }),
     uploaded: false,
   })
 

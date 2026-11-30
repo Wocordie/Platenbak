@@ -9,9 +9,12 @@ export interface LocalRecord extends Record {
   dirty: boolean
 }
 
-/** A photo row with web-only extras: the stored blob and the upload flag. */
+/** A photo row with web-only extras: the stored full-size and thumbnail blobs, plus the upload flag. */
 export interface LocalPhoto extends PhotoMeta {
+  /** Full-size image (long edge ≤ 1600px, JPEG). */
   blob: Blob
+  /** Thumbnail (long edge ≤ 400px, JPEG). */
+  thumbBlob: Blob
   uploaded: boolean
 }
 

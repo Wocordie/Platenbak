@@ -39,7 +39,7 @@ apps/server/src/            index.ts, db.ts, routes/, auth.ts
 - `Record`: id (uuid v4), artist, title, year?, genres: string[], notes?, tracks: Track[], coverPhotoId?, createdAt, updatedAt (ISO strings), deletedAt: string | null
 - `Track`: id, side (string, e.g. "A"), number (int), title
 - `Photo` (metadata): id, recordId, kind ("front" | "back" | "other"), mime, width, height, createdAt, updatedAt, deletedAt: string | null
-- Web-only local extras: photo `blob`, `uploaded: boolean`; record `dirty: boolean`.
+- Web-only local extras: photo `blob`, `thumbBlob`, `uploaded: boolean`; record `dirty: boolean`.
 - Deletes are soft (`deletedAt`). Never hard-delete synced rows.
 - Conflict rule: last-write-wins by `updatedAt`.
 

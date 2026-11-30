@@ -66,11 +66,13 @@ OCR / online metadata lookup, wishlist, multi-user accounts, native app store bu
   > `records.ts` repository over the Dexie table: create (uuid + timestamps + normalized fields), partial update, soft delete, get, and list sorted by artistNorm → year (missing last) → titleNorm; every write stamps `updatedAt` and `dirty`.
   > Verified: 9 fake-indexeddb tests cover create/update/delete/get/list ordering, exclusion of deleted rows and the dirty flag; `pnpm check` green.
 
-- [ ] **2.3 Photos repository + image processing**
+- [x] **2.3 Photos repository + image processing**
   - Files: `apps/web/src/db/photos.ts`, `apps/web/src/lib/image.ts`.
   - `processImage(file)` → `{ full: Blob, thumb: Blob, width, height }` using canvas, EXIF-orientation aware (use `createImageBitmap(file, { imageOrientation: 'from-image' })`). Max 1600px long edge, thumbnail 400px.
   - Repository: `addPhoto(recordId, kind, file)`, `getPhotoBlob`, `getThumbBlob`, `listPhotosForRecord`, `softDeletePhoto`, `setCover`.
   - Done when: pure-logic parts (size calculation) unit tested; repository tested with mocked `processImage`.
+  > `lib/image.ts`: pure size math (`scaleToMaxEdge`, never upscales, min 1px) + `processImage` via `createImageBitmap(file, { imageOrientation: 'from-image' })` → canvas JPEG 0.85 (full ≤1600px, thumb ≤400px).
+  > `db/photos.ts`: addPhoto/getPhotoBlob/getThumbBlob/listPhotosForRecord (non-deleted)/softDeletePhoto/setCover (via `updateRecord`). Note: extended `LocalPhoto` with a required `thumbBlob` field (no index change, Dexie stays v1; 2.1 test + AGENTS.md updated) since both blobs must be stored for task 8.3's full+thumb upload.
 
 ## Phase 3 — Add / edit record UI
 
